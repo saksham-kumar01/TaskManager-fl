@@ -1,54 +1,93 @@
-# Task Manager
+# Task Manager fl
 
-Aplikasi manajemen tugas (Task Manager) yang dikembangkan menggunakan Flutter. Aplikasi ini memungkinkan pengguna untuk mengelola tugas-tugas mereka dengan mudah, termasuk menambah, mengedit, menghapus, dan melacak status tugas.
+A simple **Flutter-based Task Manager application** that helps users organize and manage their daily tasks efficiently. The application allows users to add, update, and manage tasks with a clean and user-friendly interface.
 
-## Fitur
+---
 
-- 📝 Tambah, edit, dan hapus tugas
-- ✅ Tandai tugas sebagai selesai/belum selesai
-- 📅 Atur tanggal deadline tugas
-- 🎯 Atur prioritas tugas (tinggi, sedang, rendah)
-- 🔍 Filter tugas berdasarkan status dan prioritas
-- 📊 Ringkasan status tugas (total, selesai, belum selesai)
-- 💾 Penyimpanan lokal menggunakan SQLite
-- 📱 Antarmuka yang responsif dan modern
+## 🚀 Features
 
-## Teknologi yang Digunakan
+* 📋 Add new tasks
+* ✏️ Edit existing tasks
+* ✅ Mark tasks as completed
+* 🗑️ Delete tasks
+* 💾 Local task storage using **SQLite**
+* 📱 Clean and responsive UI built with **Flutter Material Design**
 
-- Flutter
-- Provider (State Management)
-- SQLite (Database)
-- Flutter Slidable
-- Intl (Format Tanggal)
+---
 
-## Documentation
+## 🛠️ Tech Stack
 
-https://github.com/user-attachments/assets/3bca4a8a-e56b-4b6c-8e40-e206acd24c4b
+* **Flutter** – UI framework
+* **Dart** – Programming language
+* **SQLite** – Local database for storing tasks
+* **Provider** – State management
 
-## Cara Menjalankan
+---
 
-1. Clone repository ini
-```bash
-git clone https://github.com/Caknoooo/PPB1-TaskManager.git task_manager
+## 📂 Project Structure
+
+```
+lib/
+ ├── models/        # Data models
+ ├── screens/       # App screens
+ ├── widgets/       # Reusable UI components
+ ├── services/      # Database services
+ └── main.dart      # App entry point
 ```
 
-2. Masuk ke direktori proyek
-```bash
-cd task_manager
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+
+```
+git clone https://github.com/saksham-kumar01/TaskManager-fl
 ```
 
-3. Install dependencies
-```bash
+2. **Navigate to the project folder**
+
+```
+cd TaskManager-fl
+```
+
+3. **Install dependencies**
+
+```
 flutter pub get
 ```
 
-4. Jalankan aplikasi
-```bash
+4. **Run the application**
+
+```
 flutter run
 ```
 
-## Pengembang
+---
 
-- **Nama:** M Naufal Badruttamam
-- **NRP:** 5025211240
-- **Kelas:** Pemrograman Perangkat Bergerak B
+
+## 📌 Requirements
+
+* Flutter SDK (latest stable version)
+* Android Studio / VS Code
+* Android Emulator or Physical Device
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome. Feel free to fork the repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is created for **educational purposes**.
+
+---
+
+## 👨‍💻 Author
+
+**Saksham**
+
+GitHub: https://github.com/saksham-kumar01
